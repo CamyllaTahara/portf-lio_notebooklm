@@ -43,8 +43,8 @@ Simples, **"Computing Machinery And Intelligence"** foi o Big Bang (se podemos a
  <img src="https://img.shields.io/badge/Maquinas_podem_pensar-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
 </a>
 
-<a href="https://impa.br/notices/folha-maquinas-podem-pensar-como-nos/" target="_blank">
- <img src="https://img.shields.io/badge/Maquinas_podem_pensar-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
+<a href="http://www.muehlenbein.org/Mue06t.pdf" target="_blank">
+ <img src="https://img.shields.io/badge/Artificial_Intelligence_and_Neural_Networks-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
 </a>
 
 <a href="https://arxiv.org/pdf/2406.08490" target="_blank">
