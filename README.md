@@ -21,11 +21,35 @@ E quem gosta de tecnologia se fascina com Alan Turing e todos os seus feitos; ao
 
 A cada artigo que lia (e relia rsrs) escrito por ele, minha admiração por quem ele foi aumentava mais. Uma mente tão sarcástica que rebatia as críticas antes de aparecerem. Ainda na década de 1930, Turing já descrevia modelos teóricos de máquinas capazes de realizar qualquer algoritmo, conceitos que décadas depois influenciariam diretamente o desenvolvimento dos computadores modernos. Por exemplo, um dos seus famosos artigos **"Computing Machinery And Intelligence"** de 1950 é o tópico perfeito para este projeto, por quê?
 
-Uma simples pergunta de Turing impulsionou quem somos hoje: **"Podem máquinas pensar?"**. Foi o início do famoso *"Teste de Turing"* ou também *"Jogo da imitação"*. Que consistia em, se um avaliador humano não conseguir distinguir, por meio de uma conversa, uma máquina de outra pessoa, diz-se que a máquina passou no teste, então sim, conclui-se que elas "pensam" - ou nos imitam perfeitamente.
-
+Uma simples pergunta de Turing impulsionou quem somos hoje: **"Podem máquinas pensar?"**. Foi o início do famoso *"Teste de Turing"* ou também *"Jogo da imitação"*. Que consistia em, se um avaliador humano não conseguir distinguir, por meio de uma conversa, uma máquina de outra pessoa, diz-se que a máquina passou no teste, então sim, conclui-se que elas "pensam" - ou nos imitam perfeitamente. 
 
 # Mas como este artigo influenciou a IA a ser o que é atualmente? #
 
 Simples, **"Computing Machinery And Intelligence"** foi o Big Bang (se podemos assim dizer) da Inteligência Artificial. Utilizando uma metáfora, Turing deixou todos os entusiastas da época com uma "pulga atrás da orelha". Cientistas queriam provar, ou não, a teoria de Alan Turing, a evolução começou ali. Anos se passaram, inúmeras máquinas já foram criadas e apreciem só tudo que temos disponível hoje.
 
 ***Então, nada mais justo do que criar um Notebook LM especialista em Alan Turing, que nos permite explorar sua história, artigos, pensamentos, críticas, e todos os seus feitos para a sociedade.***
+
+# Links utilizados para a curadoria de dados: #
+
+<a href="https://courses.cs.umbc.edu/471/papers/turing.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/Computing_Machiney_and_Intelligence -2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0"e" alt="Site Oficial">
+</a>
+
+<a href="https://365datascience.com/trending/a-brief-history-of-ai/" target="_blank">
+ <img src="https://img.shields.io/badge/A_brief_history_of_ia-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
+</a>
+
+<a href="https://impa.br/notices/folha-maquinas-podem-pensar-como-nos/" target="_blank">
+ <img src="https://img.shields.io/badge/Maquinas_podem_pensar-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
+</a>
+
+<a href="https://impa.br/notices/folha-maquinas-podem-pensar-como-nos/" target="_blank">
+ <img src="https://img.shields.io/badge/Maquinas_podem_pensar-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
+</a>
+
+<a href="https://arxiv.org/pdf/2406.08490" target="_blank">
+ <img src="https://img.shields.io/badge/Universal_Turing_Machine-2D3748?style=for-the-badge&logo=google-chrome&logoColor=A0AEC0" e" alt="Site Oficial">
+</a>
+
+# Engenharia de Prompts na prática: #
+
