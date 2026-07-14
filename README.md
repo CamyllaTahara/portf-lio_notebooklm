@@ -106,6 +106,8 @@ Winston Churchill afirmou que Turing deu a contribuição individual mais import
 
 
 
+
+
 3. O "Jogo da Imitação" e a Inteligência Artificial
 
 Em 1950, Turing deslocou a discussão filosófica sobre se "máquinas podem pensar" para um terreno prático com o Teste de Turing
@@ -123,7 +125,7 @@ Alguma pergunta antes de mergulharmos nos detalhes de como sua máquina universa
 
 **Considerações finais:**
 
-Conclui-se que, foi adotada uma narrativa mais direta no que diz respeito a quem foi Alan Turing e no que ele foi importante para a área de tecnologia. Contém uma beve explicação sobre sua história de vida. A introdução carregou todo enredo do contexto fornecido, tópicos organizados e separados para evitar a fadiga dos alunos, finalizando com uma pergunta que se relaciona diretamente para o desenvolvimento de tópicos futuros. Pode se considerar uma resposta de acordo com a expectativa. 
+Conclui-se que, foi adotada uma narrativa mais direta no que diz respeito a quem foi Alan Turing e no que ele foi importante para a área de tecnologia. Contém uma beve explicação sobre sua história de vida. A introdução carregou todo enredo do prompt fornecido, tópicos organizados e separados para evitar a fadiga dos alunos, finalizando com uma pergunta que se relaciona diretamente para o desenvolvimento de tópicos futuros. Pode se considerar uma resposta de acordo com a expectativa. 
 
 ***Segundo Caso:***
 
@@ -140,7 +142,7 @@ Sem criação de cenário, apenas um contexto simples e objetivo.
 
 **Resultado esperado:**
 
-O desenvolvimento de uma resposta mais focada no que contexto pedido, ou seja, sem enrolação e assuntos além do que foi solicitado.
+O desenvolvimento de uma resposta mais focada no que foi pedido, ou seja, sem enrolação e assuntos além do que foi solicitado.
 
 
 **Resposta obtida:**
@@ -308,3 +310,35 @@ Além disso, não há informações nos documentos sobre detalhes específicos d
 **Considerações finais:**
 
 O resultado atendeu as expectativas, a IA não alucinou, indicou com clareza os tópicos que não havia fontes confiáveis, mas explicou de forma objetiva os assuntos disponíveis em sua base de dados
+
+
+# Troubleshooting #
+
+| **Problema Detectado** | **Causa** | **Resolução** |
+| -------- | -------- | -------- |
+Inconsistência durante a procura de dados:
+Quando questionada de forma ampla, a IA afirmou que não havia informações sobre a rotina de Alan Turing durante a sua estadia em Princeton. Mas, ao reformular a pergunta de forma cirúrgica sobre hobbies e lazer, ela localizou os registros e detalhou até as suas viagens e criptografia como passatempo.| Mecanismos de busca semântica em documentos (RAG) priorizam grandes conceitos em perguntas abertas. Informações menores e pessoais do texto original ficam ocultas se não forem invocadas pelo termo exato. | Reescrever o prompt forçando uma busca específica e restrita, limitando a IA a entregar dados apenas se estiverem de fato na base (evitando desvios e forçando-a a olhar as notas profundas).  |
+| Respostas muito genéricas: Ao ser questionada sobre assuntos além do esperado nas fontes, a IA "esqueceu" as restrições dos arquivos e recorreu ao conhecimento geral.  | O NotebookLM possui uma inteligência base robusta pré-treinada (sua memória interna). Quando um questionamento ultrapassa os limites dos PDFs, o modelo tende a usar esse background em vez de focar estritamente nas fontes enviadas.  | Desenvolver prompts focados exclusivamente na análise estrutural dos PDFs, fornecendo regras rígidas de negação e exigindo que a IA aponte o que não possui antes de tentar responder de forma ampla. |
+
+# Miniguia #
+***Resumos dos assuntos abordados:***
+- A Vida de Alan Turing e seu Legado: Uma análise sobre suas contribuições fundamentais para a sociedade e a tecnologia. Turing foi um marco para o desenvolvimento da computação moderna; sua mente visionária, que estava décadas à frente do seu tempo, continua a impactar a nossa realidade até hoje.
+
+- Engenharia de Prompts no NotebookLM: Documentação das melhores estratégias e estruturas de perguntas para extrair o máximo potencial da ferramenta, transformando documentos estáticos em uma base de conhecimento dinâmica e inteligente.
+
+- Mitigação de Erros e Contextualização: Identificação de práticas e prompts que devem ser evitados, além do uso de contextos avançados para garantir respostas maduras, precisas e livres de alucinações, focando sempre na fidelidade às fontes fornecidas.
+
+**Glossário:**
+- *Prompt*: A comunicação entre humano e máquina, é a tradução da nossa língua para a linguagem de máquina.  
+- *Roleplay:* Uma forma de treinamento em que a IA assume um determinado personagem, seja um vendedor, secretário, professor, etc. O que foi determinado para ele durante a conversa.  
+- *Contexto em IA:* Quando falamos sobre contexto inserido no mundo da Inteligência Artificial, significa que, a máquina guarda informações até determinado momento da conversa (este espaçamento denominados "Janela de Contexto"), desta forma, a IA é capaz de "lembrar" de um determinado assunto sem que o usuário precise dar novamente o contexto da conversa.  
+- *Troubleshooting*: Processo onde se identifica e soluciona problemas de: Interpretação, contexto, resposta.   
+- *RAG:*Retrieval-Augmented Generation (Geração Aumentada por Recuperação) permite que o modelo procure por informações em bases externas.  
+- *Memória pré-treinada:" O modelo é treinado com uma quantidade limitada de dados sobre determinado assunto, somente para ter uma base e conhecimento.
+
+**Prompts reutilizáveis:**
+1. Para uma comprenssão desde o começo desta jornada: "Quem foi Alan Turing? Destaque seus principais feitos para a sociedade. Por que esta figura é tão importante?"
+2. Especifícar a linha do tempo de Alan Turing: "Descreva uma linha do tempo profissional de Alan Turing, destacando todas as suas benfeitorias"
+3. Destaque para os artigos: "Explique porque Alan Turing foi o pioneiro da Inteligência Artificial"
+4. Foco no principal questionamento: "Podem máquinas pensar? Explique sobre esta indagação e tudo que ocasionou para os dias atuais"
+5. Teste de Turing: "O que foi o Teste de Turing? O que Turing queria provar ou mostrar com esse teste?"
